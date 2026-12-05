@@ -201,7 +201,7 @@ window.KHAMARI_I18N = {
     `,
     contactTitle: "যোগাযোগ করুন",
     contactHtml: `
-      <p><strong>হেল্পলাইন:</strong> ১৬২৪৫ (সকাল ৮টা – রাত ১০টা)</p>
+      <p><strong>হেল্পলাইন:</strong> ১৬২৪৫ (২৪/৭)</p>
       <p><strong>ইমেইল:</strong> support@khamari-ai.bd</p>
       <p><strong>ঠিকানা:</strong> খামারী এগ্রি-টেক হাব, উত্তরা, ঢাকা, বাংলাদেশ।</p>
     `,
@@ -417,7 +417,7 @@ window.KHAMARI_I18N = {
     `,
     contactTitle: "Contact Us",
     contactHtml: `
-      <p><strong>Farmer Helpline:</strong> 16245 (8:00 AM – 10:00 PM)</p>
+      <p><strong>Farmer Helpline:</strong> 16245 (24/7)</p>
       <p><strong>Email:</strong> support@khamari-ai.bd</p>
       <p><strong>Office:</strong> Khamari Agri-Tech Hub, Uttara, Dhaka, Bangladesh</p>
     `,
